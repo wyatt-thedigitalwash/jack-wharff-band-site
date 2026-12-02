@@ -18,16 +18,16 @@ const RELEASES: {
     cta: "Pre-Save",
   },
   {
+    title: "Sunburnt Summer (with Mackenzie Carpenter)",
+    subtitle: "sunburnt summer",
+    cover: "/covers/TheJackWharffBand_SunburntSummer_Cover.jpg",
+    href: "https://jackwharffband.ffm.to/sunburntsummer.OWE",
+  },
+  {
     title: "Torn Up Sweater",
     subtitle: "torn up sweater",
     cover: "/covers/TheJackWharffBand_TornUpSweater_Cover.jpg",
     href: "https://thejackwharffband.ffm.to/tornupsweater.OWE",
-  },
-  {
-    title: "Small Town Heart",
-    subtitle: "small town heart",
-    cover: "/covers/TheJackWharffBand_SmallTownHeart_Cover.jpg",
-    href: "https://jackwharffband.ffm.to/smalltownheart.OWE",
   },
 ];
 

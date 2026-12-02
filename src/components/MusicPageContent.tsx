@@ -18,6 +18,13 @@ const RELEASES: {
     href: "https://thejackwharffband.ffm.to/cominghome.OWE",
   },
   {
+    title: "Sunburnt Summer (with Mackenzie Carpenter)",
+    displayTitle: "sunburnt summer",
+    year: "2026",
+    cover: "/covers/TheJackWharffBand_SunburntSummer_Cover.jpg",
+    href: "https://jackwharffband.ffm.to/sunburntsummer.OWE",
+  },
+  {
     title: "Torn Up Sweater",
     displayTitle: "torn up sweater",
     year: "2026",
