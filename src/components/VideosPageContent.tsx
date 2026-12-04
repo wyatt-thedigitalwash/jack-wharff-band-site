@@ -4,6 +4,7 @@ import { useRef } from "react";
 import { useScroll, useTransform, motion } from "framer-motion";
 
 const VIDEOS = [
+  { embedId: "PvETVd9OW24" }, // Coming Home (Official Video)
   { embedId: "sC0ETOknj3g" },
   { embedId: "y03zp4mhhw4" },
   { embedId: "PZ_IveCpQFg" },
