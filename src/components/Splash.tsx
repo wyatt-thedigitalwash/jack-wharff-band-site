@@ -8,8 +8,8 @@ import { usePathname } from "next/navigation";
 // Versioned so a new campaign re-shows the splash to everyone automatically.
 // Bump the suffix when the release changes. sessionStorage, not localStorage:
 // it should come back on a new session, not be dismissed forever.
-const SPLASH_KEY = "jw_splash_cominghome";
-const PRESAVE_LINK = "https://thejackwharffband.ffm.to/cominghome.OWE";
+const SPLASH_KEY = "jw_splash_cominghome_out";
+const LISTEN_LINK = "https://thejackwharffband.ffm.to/cominghome.OWE";
 
 // The album cover photo without its type. The lockup is laid over it
 // separately so it stays sharp at any size and the photo can crop freely.
@@ -56,7 +56,7 @@ export default function Splash() {
       id="splash-overlay"
       role="dialog"
       aria-modal="true"
-      aria-label="Coming Home. New album from The Jack Wharff Band, out December 4"
+      aria-label="Coming Home. New album from The Jack Wharff Band, out now"
     >
       <div className="splash-backdrop" aria-hidden="true">
         <Image
@@ -70,7 +70,7 @@ export default function Splash() {
       </div>
 
       {/* Lockup and date over the roofline, sitting right of centre as on
-          the cover; pre-save and entry at the foot. On phones the photo is
+          the cover; listen and entry at the foot. On phones the photo is
           always cropped to full height, so the roof sits at a fixed point and
           the lockup is pinned just below it. Wider screens split the free
           height 2:1 instead. Either way the column scrolls rather than
@@ -103,7 +103,7 @@ export default function Splash() {
                 textShadow: "0 1px 14px rgba(0, 0, 0, 0.5)",
               }}
             >
-              out december 4
+              out now
             </p>
           </div>
 
@@ -115,12 +115,12 @@ export default function Splash() {
               style={{ animationDelay: "300ms" }}
             >
               <a
-                href={PRESAVE_LINK}
+                href={LISTEN_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto text-center bg-white text-black border border-white text-sm tracking-[0.04em] px-8 py-3 hover:opacity-80 transition-opacity"
               >
-                pre-save/pre-order now
+                listen now
                 <span className="sr-only"> (opens in new tab)</span>
               </a>
               <button

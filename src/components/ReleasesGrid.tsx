@@ -15,7 +15,6 @@ const RELEASES: {
     subtitle: "coming home",
     cover: "/covers/TheJackWharffBand_ComingHome_Cover.jpg",
     href: "https://thejackwharffband.ffm.to/cominghome.OWE",
-    cta: "Pre-Save",
   },
   {
     title: "Sunburnt Summer (with Mackenzie Carpenter)",

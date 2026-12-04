@@ -11,7 +11,7 @@ import Splash from "@/components/Splash";
 
 // Keep in sync with SPLASH_KEY in src/components/Splash.tsx. Read before paint
 // so a visitor who already entered this session never sees the splash flash.
-const SPLASH_KEY = "jw_splash_cominghome";
+const SPLASH_KEY = "jw_splash_cominghome_out";
 const splashScript = `try{var e=document.documentElement;if(sessionStorage.getItem('${SPLASH_KEY}')){e.classList.add('splash-entered')}else if(location.pathname.indexOf('/legal')===0){e.classList.add('splash-exempt')}}catch(err){}`;
 
 // Brand face: Tamil Sangam MN, extracted from the supplied .ttc collection

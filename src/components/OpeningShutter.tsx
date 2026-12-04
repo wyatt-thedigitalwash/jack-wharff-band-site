@@ -59,26 +59,16 @@ export default function OpeningShutter() {
           style={{ filter: "drop-shadow(0 2px 12px rgba(35, 31, 32, 0.6))" }}
         />
 
-        {/* Same smart links as the release grid and splash: update all three
-            together when the campaign moves on. Once Coming Home is out, drop
-            the pre-save and point the primary button at the album. */}
+        {/* Same smart link as the release grid and splash: update all three
+            together when the campaign moves on. */}
         <div className="pointer-events-auto mt-10 md:mt-12 flex flex-col md:flex-row items-stretch md:items-center gap-3 md:gap-4 w-full max-w-[280px] md:w-auto md:max-w-none">
-          <a
-            href="https://thejackwharffband.ffm.to/tornupsweater.OWE"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hero-cta hero-cta-primary"
-          >
-            Listen to Torn Up Sweater
-            <span className="sr-only"> (opens in new tab)</span>
-          </a>
           <a
             href="https://thejackwharffband.ffm.to/cominghome.OWE"
             target="_blank"
             rel="noopener noreferrer"
-            className="hero-cta hero-cta-secondary"
+            className="hero-cta hero-cta-primary"
           >
-            Pre-save Coming Home
+            Listen to Coming Home
             <span className="sr-only"> (opens in new tab)</span>
           </a>
         </div>
